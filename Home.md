@@ -1,1 +1,1 @@
-<h3>Welcome to the ceng-407-408-2025-2026-AI-Powered-Spaced-Repetition-System-Based-Language-Learning-App-Syntagma wiki page</h3>
+<h3>Welcome to the Spaced Repetition System Based Language Learning App Syntagma wiki page</h3>
