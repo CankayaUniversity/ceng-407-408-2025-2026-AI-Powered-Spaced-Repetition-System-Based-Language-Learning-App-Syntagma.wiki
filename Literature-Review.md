@@ -1,5 +1,6 @@
 LITERATURE REVIEW
 
+[Absract](url)
 Syntagma is a smart language learning app that uses artificial intelligence (AI) to help people learn foreign languages more effectively. The project’s main goal is to turn regular media consumption, like watching videos or reading online, into an effective way to learn vocabulary and achieve fluency. 
 
  
