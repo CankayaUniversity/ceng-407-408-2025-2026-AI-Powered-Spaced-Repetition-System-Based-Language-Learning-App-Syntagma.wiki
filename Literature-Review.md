@@ -112,7 +112,6 @@ Stability (S): The time, in days, required for R to decrease from 100% to 90%. F
 
 Difficulty (D): The inherent complexity of a particular information. It represents how difficult it is to increase memory stability after a review. 
 
-
 In FSRS, these three values are collectively called the "memory state". The value of R changes daily, while D and S change only after a card has been reviewed. Each card has its own DSR values, in other words, each card has its own memory state. To accurately estimate the DSR values, FSRS analyzes the user's review history and uses machine learning to find parameters that provide the best fit to the review history. 
 
 ## 3. System Architecture Components: 
@@ -149,7 +148,7 @@ Reduces boilerplate code
 
 Manages entity relationships and transactions automatically 
 
-### 3.1.3 Lombok 
+**Lombok** 
 
 Lombok is a Java library that reduces boilerplate code​ [11]​by automatically generating commonly used methods such as getters, setters, constructors, toString(), and equals/hashCode(). 
 
@@ -163,9 +162,7 @@ Simplifies maintenance and improves readability
 
 Speeds up development by reducing manual coding of boilerplate methods​ [11]​ 
 
- 
-
-### 3.1.4 Mockito 
+**Mockito**
 
 Mockito is a popular Java library used for unit testing by creating mock objects​ [13]​. 
 Mocking allows to simulate the behavior of external dependencies such as databases, APIs, or services, so that tests can focus only on the component being tested​ [14]​. 
@@ -178,9 +175,7 @@ Makes unit tests faster, more reliable, and isolated
 
 Allows developers to control and verify interactions with dependencies 
 
- 
-
-### 3.1.5 Spring Boot: 
+**Spring Boot**
 
 Spring Boot is a sub-framework derived from the Spring ecosystem. In the modern trend of separating the front-end and back-end layers, Spring Boot allows developers to build server-side applications quickly and efficiently. Its auto-configuration mechanism significantly reduces the need for manual setup and enhances development productivity​ [15]​ 
 
@@ -190,7 +185,7 @@ Spring Boot's microservices architecture enhances the scalability and maintainab
 
 Spring Boot's role in creating a Service-Oriented Architecture (SOA)-based REST service API at the Atmospheric Radiation Measurement (ARM) Data Center showcases its utility in bridging the divide between frontend user interfaces and backend databases​ [16]​ 
  
-### 3.1.6 SLF4J: 
+**SLF4J**
 
 The Simple Logging Facade ​[17]​ for Java, serves as a simple facade or abstraction for various logging frameworks. SLF4J allows the end-user to plug in the desired logging framework at deployment time ​[18]​. 
 
@@ -200,7 +195,7 @@ SLF4J is facade and we can write code once but switch to another logging framewo
 
 Reduces coupling​ [19]​ between application and logging framework 
 
-### 3.1.7 Logback:  
+**Logback**
 
 Logback is a logging framework that works perfectly with Spring-Boot applications​ [20]​. 
 
@@ -208,7 +203,7 @@ In this project, Logback is used for:
 
 Built-in support for SLF4J 
 
-### 3.1.8 PostgreSQL: 
+**PostgreSQL**
 
 Several studies have compared relational databases in the context of e-learning and high-performance data management applications, often highlighting the advantages of PostgreSQL over conventional systems like MySQL. 
 
@@ -216,13 +211,13 @@ Jeyaraj et al. (2022) proposed a system designed to promote the adoption of Post
 
 Further substantiating this position, Salunke and Ouda (2024) conducted a comprehensive benchmarking study comparing the performance of PostgreSQL and MySQL under real-world, high-load scenarios. Their research introduced a Python-based benchmarking framework to evaluate query execution time, latency, and concurrent processing capabilities. Experimental results demonstrated that PostgreSQL achieved significantly lower latency than MySQL—up to faster in select queries and faster in conditional selects—while maintaining stable performance during simultaneous operations ​[22]​. These findings confirm PostgreSQL’s suitability for applications requiring low data latency and high concurrency, making it an optimal choice for large-scale backend systems such as learning platforms or continuous authentication environments. This collective body of research indicates a growing trend toward adopting PostgreSQL for scalable and educational database systems due to its superior architectural and performance advantages. 
 
-### 3.1.9 DBeaver: 
+**DBeaver** 
 
 DBeaver is a universal database management tool. DBeaver allows for easy data editing in a spreadsheet-like interface​ [23]​.  
 
 DBeaver was chosen for the Spring Boot-based development process to visualize and manage the database structure more efficiently. This tool significantly simplifies the processes of reviewing, editing, and managing database designs within the project. 
 
-### 3.1.10 Docker: 
+**Docker** 
 
 Mhatre (2023) examined the role of Docker and Kubernetes within microservices-based software architectures, emphasizing their contributions to scalability, flexibility, and reliability in modern development.​ [24]​ Docker ensures consistent runtime environments across development, testing, and production stages, eliminating deployment discrepancies, while Kubernetes provides automated orchestration, scaling, and load balancing for containerized applications. 
 
@@ -230,7 +225,7 @@ In this project, however, Docker was preferred over Kubernetes because, although
 
 Thus, Docker was selected as the primary containerization technology to simplify deployment, ensure portability, and improve development efficiency. 
 
-### 3.1.11 Swagger: 
+**Swagger** 
 
 Lama (2025) emphasizes in his study that API documentation is a critical component in software projects that directly impacts interteam communication and development efficiency.  
 
@@ -244,7 +239,7 @@ This approach both streamlines the flow of information between developers and en
 
 The study's results demonstrate that Swagger provides transparency, accuracy, and speed in API management and forms the foundation of interactive API ecosystems in modern software development​ [25]​. 
 
-### 3.1.12 Postman: 
+**Postman** 
 
 Kore et al. (2022) presented an overview of Postman, a leading platform for API testing and automation widely adopted by developers and enterprises​ [26]​ 
 
