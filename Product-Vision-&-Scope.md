@@ -50,7 +50,7 @@ AI Integration: translation, example sentence generation.
 
 ## Feature Breakdown 
 
-**Chrome   Extension**
+### Chrome   Extension
 
 1. Content Parser 
 
@@ -64,7 +64,7 @@ AI Integration: translation, example sentence generation.
 
 &emsp; &emsp; A pop-up interface when words are hovered or clicked, displaying the dictionary definition and “Create a flashcard” button. 
 
-**NLP Engine**
+### NLP Engine
 
 1. **Text Processing**
 &emsp; &emsp; The module is responsible for ingesting raw text from the content parser.
