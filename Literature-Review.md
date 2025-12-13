@@ -353,4 +353,141 @@ A key benefit of mobile accessibility is ubiquitous access. Users can find learn
 
 Finally, multimodal learning and push notifications sustain engagement. Combining text, audio, and visuals strengthens vocabulary and pronunciation ​[39]​, while reminders and progress tracking encourage consistent study habits ​[37]​. Overall, mobile accessibility enables a flexible, inclusive, and continuous approach to language learning. 
 
+<table>
+  <tr>
+    <th>Application</th>
+    <th>UI/UX Design </th>
+    <th>Gamification Level</th>    
+    <th>Personalization & Adaptive Learning</th>
+    <th>Notification Usage</th>
+    <th>Vocabulary / Word Management</th>
+    <th>Additional Notes</th>
+  </tr>
+  <tr>
+    <td>Duolingo</td>
+    <td>Colorful, minimal, icon-based; fast tap-interaction</td>
+    <td>Very high: streaks, XP, badges, levels</td>
+    <td>Moderate: adjusts lesson difficulty based on progress</td>
+    <td>Frequent daily reminders</td>
+    <td>Basic vocabulary tracking; limited customization</td>
+    <td>Highly gamified; widely used; simple micro-lessons</td>
+  </tr>
+  <tr>
+    <td>Memrise</td>
+    <td>Visual-focused; simple layout; includes user-generated video clips</td>
+    <td>Medium: points, levels</td>
+    <td>Low–medium: adjusts pace slightly</td>
+    <td>Frequent motivational reminders</td>
+    <td>Strong flashcard system; users can create their own decks</td>
+    <td>Uses real native-speaker videos; community-driven content</td>
+  </tr>
+  <tr>
+    <td>Babbel</td>
+    <td>Clean, serious, professional UI; lesson-focused</td>
+    <td>Low: minimal gamification</td>
+    <td>Strong: structured lesson paths based on level</td>
+    <td>Moderate notifications</td>
+    <td>Strong review system; spaced repetition</td>
+    <td>More academically structured; requires subscription</td>
+  </tr>
+  <tr>
+    <td>Busuu</td>
+    <td>Modern design; strong community integration</td>
+    <td>Medium: achievements and goals</td>
+    <td>High: personalized study plan + AI reviews</td>
+    <td>Regular reminders</td>
+    <td>Personal vocabulary list; community corrections</td>
+    <td>Social learning: natives correct your writing/speaking</td>
+  </tr>
+  <tr>
+    <td>LingQ</td>
+    <td>Text-heavy, simple UI; color-coded words</td>
+    <td>Very low</td>
+    <td>Very high: personalized content, smart suggestions, vocabulary-based adaptation</td>
+    <td>Moderate</td>
+    <td>One of the most advanced vocab systems (highlighting, stats, word tracking)</td>
+    <td>Best for reading & listening immersion; highly customizable</td>
+  </tr>
+</table>
+
+**Push Notification Frequency and User Behavior**
+
+Push notifications play a central role in sustaining user engagement in mobile learning environments by prompting users to return to the application and maintain consistent study habits. However, notification frequency is a decisive factor that can significantly influence user behavior, perceived app intrusiveness, and long-term retention. The empirical findings of Wohllebe et al. (2021) provide one of the most comprehensive experimental analyses on this topic, making it directly relevant for mobile-based language learning applications​ [40]​. 
+
+In their large-scale experiment involving 17,500 real app users, five different notification frequency groups were observed over a seven-week period. The results demonstrated that higher notification frequency leads to a substantial increase in uninstall rates. Specifically, users receiving two notifications per week exhibited noticeably higher uninstall percentages compared to groups receiving weekly or bi-weekly notifications ​[40]​. This indicates that excessive notifications can be perceived as intrusive, ultimately harming user retention. 
+
+Regarding user interaction patterns, the study reported that direct open rates (opening the app by tapping the notification) decrease significantly as notification frequency increases. Users become less responsive to notifications when they feel overwhelmed by their frequency. Conversely, indirect open rates (opening the app within 12 hours without tapping the notification) did not show a statistically significant decline. This suggests that while users may ignore overly frequent notifications, they do not entirely lose interest in the app content. 
+
+Parallel findings in the broader literature also support this relationship between excessive notifications and reduced user receptiveness. Prior research shows that users typically tolerate up to three notifications per day before negative reactions occur, especially in learning or health-related applications — beyond that threshold, interaction rates begin to drop and perceived annoyance rises ​[40]​. 
+
+Overall, push notifications remain an essential mechanism for activating and re-engaging users; however, the evidence shows that overly frequent, non-personalised notifications can lead to a rapid decline in direct engagement and increase app abandonment. For language learning applications, notification strategies must therefore be: 
+
+* optimally timed 
+
+* moderate in frequency 
+
+* context-aware 
+
+* personalized to user behavior and progress 
+
+Such a balanced approach helps reinforce learning habits while avoiding the user fatigue and churn associated with excessive notification frequency. 
+
  
+
+**React Native in Mobile App** 
+
+React is an open-source JavaScript library developed by Facebook, focused exclusively on building user interfaces (UIs) and forming the foundation of modern, fast, and scalable web applications​ [41]​. The core strength of React lies in its philosophy of breaking down complex interfaces into small, independent, and reusable "components," a modular architecture that significantly speeds up development and prevents code duplication. Its most critical advantage is the Virtual DOM (Document Object Model); instead of directly manipulating the real browser structure, React efficiently updates only the changed parts of the UI, ensuring superior performance and a highly responsive user experience, which is essential for data-intensive and dynamic projects. Ultimately, adopting React for your project provides robust scalability, easier debugging due to its declarative and one-way data flow, a massive supportive community, and future-proof potential, including cross-platform development via React Native, all of which contribute to reduced technical debt and long-term project success.  
+
+**System Architecture and Technology Stack** 
+
+The project relies on a robust backend and specialized front-end components: 
+
+<table>
+  <tr>
+    <th>Component Category</th>
+    <th>Key Technologies</th>
+    <th>Function and Rationale</th>
+  </tr>
+  <tr>
+    <td>Backend Framework</td>
+    <td>Spring Boot</td>
+    <td>Allows quick, efficient construction of server-side a, creating a Service-Oriented Architecture (SOA)-based REST service API.</td>
+  </tr>
+  <tr>
+    <td>Data Persistence</td>
+    <td>PostgreSQL</td>
+    <td>Selected for its advanced SQL compliance and superior performance capabilities in high-concurrency environments, demonstrating significantly lower latency than alternatives like MySQL.</td>
+  </tr>
+  <tr>
+    <td>Data Management</td>
+    <td>Hibernate + Spring Data JPA</td>
+    <td>Acts as an Object-Relational Mapping (ORM) tool, automatically generating SQL queries and eliminating the need to write raw SQL for CRUD operations.</td>
+  </tr>
+  <tr>
+    <td>Development Tools</td>
+    <td>Gradle, Lombok, Mockito, Swagger, Postman</td>
+    <td>Gradle manages dependencies and automates tasks; Lombok reduces boilerplate code for better readability; Mockito is used for faster, isolated unit testing by simulating dependencies; Swagger standardizes and automates interactive API documentation; and Postman is used for designing, executing, and validating RESTful API requests.</td>
+  </tr>
+  <tr>
+    <td>Deployment</td>
+    <td>Docker</td>
+    <td>Used for containerization to ensure a consistent runtime environment and simplify deployment, offering sufficient scalability for small to medium-sized projects compared to Kubernetes.</td>
+  </tr>
+  <tr>
+    <td>Content Generation</td>
+    <td>Chrome Extension & NLP</td>
+    <td>The extension extracts text/subtitles (using tools like yt-dlp and Readability.js). Natural Language Processing (NLP) components, including tokenization, lemmatization, POS tagging, and filtering using SUBTLEX word lists, are then applied to create high-quality, context-aware flashcards.</td>
+  </tr>
+  <tr>
+    <td>Mobile Application</td>
+    <td>React Native, Gamification</td>
+    <td>React Native is used to build the mobile application. The UI/UX is designed to be simple and engagement-oriented. Gamification elements (streaks, badges, points) are included to enhance motivation and build continuous study habits.</td>
+  </tr>
+  <tr>
+    <td>User Engagement</td>
+    <td>Personalization & Notifications</td>
+    <td>Systems analyze user data to create individualized recommendations. However, the research stresses that high Push Notification Frequency leads to increased uninstall rates and decreased direct open rates, requiring notifications to be moderate, personalized, and optimally timed.</td>
+  </tr>
+</table>
+
+
