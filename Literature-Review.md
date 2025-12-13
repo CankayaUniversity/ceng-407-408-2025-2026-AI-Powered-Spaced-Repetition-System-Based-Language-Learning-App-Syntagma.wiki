@@ -255,7 +255,7 @@ Their implementation in a banking and financial services project demonstrated ho
 
 Since most of our media consumption is done on browsers, it makes sense to embed our learning tools directly into the user’s web experience. The Chrome extension acts as the gateway between web content and Syntagma’s personalized language learning system. 
 
-### 3.2.1 Subtitle and Text Extraction 
+**Subtitle and Text Extraction** 
 
 The extension will interface with video platforms and general websites to extract readable text content. 
 
@@ -267,11 +267,11 @@ netflix-to-srt: A GitHub tool that allows subtitle extraction from Netflix video
 
 Readability.js: Mozilla’s tool for cleaning articles by stripping cluttered HTML from web pages​ [29]​ 
 
-### 3.2.2 Dictionary Lookup and Interaction 
+**Dictionary Lookup and Interaction** 
 
 Users can click or hover on words in subtitles or website text. The extension displays a pop-up with dictionary definitions, translations, and example usage. 
 
-### 3.2.3 NLP-Driven Flashcard Creation 
+**NLP-Driven Flashcard Creation** 
 
 This stage transforms selected or parsed sentences into high-quality flashcards using multiple NLP components: 
 
@@ -301,7 +301,7 @@ If unavailable, synthetic audio can be generated using Google TTS​ [34]​.
 
 ### 3.3 Frontend and Design 
 
-### 3.3.1. User Interface (UI) Design and User Experience (UX) 
+**User Interface (UI) Design and User Experience (UX)** 
 
 The front-end design of mobile language learning applications is one of the most critical components directly affecting the user experience. The User Interface (UI) in these applications is not merely a visual element but a key factor that determines the effectiveness of the learning process ​[35]​. 
 
@@ -319,7 +319,7 @@ Intuitive Navigation: Components that enable users to easily reach their desired
 
 Furthermore, instant feedback mechanisms play a vital role in the user experience. Users immediately see whether their answers are correct or incorrect, reinforcing learning through immediate response and repetition. This fast feedback loop creates an interactive and supportive learning environment ​[35]​. 
 
-### 3.3.2 Gamification and Motivation 
+**Gamification and Motivation** 
 
 Gamification is one of the most widely used strategies to enhance user motivation in mobile language learning applications. This approach integrates game-like elements into the learning process. 
 
@@ -337,7 +337,7 @@ Applications like Duolingo​ [1]​, Memrise​ [2]​, and Busuu​ [4]​ ext
 
 Significantly, gamification encourages voluntary engagement rather than forced participation. Studies have shown that voluntary users interact with language learning applications more frequently and for longer durations compared to mandatory users. This highlights that the inclusion of motivation-enhancing features is critical for maintaining long-term user engagement and consistent application use ​[36]​. 
 
-### 3.3.3 Personalization and Adaptive Learning 
+**Personalization and Adaptive Learning** 
 
 Personalization is another defining feature of modern mobile language learning applications. These systems analyze user data—such as learning habits, progress pace, and areas of strength or weakness—to create individualized recommendations, reminders, and review schedules​ [37]​. 
 
@@ -345,7 +345,7 @@ This adaptive design allows each learner to control their own learning journey. 
 
 Push Notifications also play a critical role in sustaining user engagement​ [38]​.  Regularly sent reminders encourage users to return to the app, helping maintain consistency in their learning routine. These features not only enhance user commitment but also help prevent interruptions in the learning process​ [37]​. 
 
-### 3.3.4. Accessibility and Mobile Learning Advantages 
+**Accessibility and Mobile Learning Advantages** 
 
 Mobile language learning apps make education flexible, personalized, and available anywhere​ [37]​. Unlike traditional classroom settings, Mobile-Assisted Learning allows users to study anytime using their smartphones or tablets. This is ideal, especially for individuals with limited time or restricted access to formal education​ [37]​. 
 
