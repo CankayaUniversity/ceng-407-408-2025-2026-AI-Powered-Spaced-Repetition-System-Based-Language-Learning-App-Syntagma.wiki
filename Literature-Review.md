@@ -98,4 +98,264 @@ Update EF: EF := EF + (0.1 - (5 - q) * (0.08 + (5 - q) * 0.02))
 
 If EF < 1.3 then EF := 1.3 (lower bound) 
 
-![alt](https://en.wikipedia.org/wiki/Spaced_repetition#/media/File:Leitner_system_alternative.svg)
+![alt](https://upload.wikimedia.org/wikipedia/commons/8/82/Leitner_system_alternative.svg)
+
+### 2.3.2 FSRS 
+
+FSRS aims to learn your memory patterns and schedule reviews more efficiently than SM-2. 
+
+FSRS is based on the Three Component Model of Memory​ [8]​. The model asserts that three variables are sufficient to describe the status of a unitary memory in a human brain. These three variables include: 
+
+Retrievability (R): The probability that the person can successfully recall a particular information at a given moment. It depends on the time elapsed since the last review and the memory stability (S). 
+
+Stability (S): The time, in days, required for R to decrease from 100% to 90%. For example, S = 365 means that an entire year will pass before the probability of recalling a particular card drops to 90%. 
+
+Difficulty (D): The inherent complexity of a particular information. It represents how difficult it is to increase memory stability after a review. 
+
+
+In FSRS, these three values are collectively called the "memory state". The value of R changes daily, while D and S change only after a card has been reviewed. Each card has its own DSR values, in other words, each card has its own memory state. To accurately estimate the DSR values, FSRS analyzes the user's review history and uses machine learning to find parameters that provide the best fit to the review history. 
+
+## 3. System Architecture Components: 
+
+ **Backend System**: 
+
+### 3.1.1 Gradle 
+
+Gradle is a build automation tool used to compile, test, and package Java projects (like Spring Boot applications)​ [9]​. 
+It manages dependencies — the external libraries your project needs — and automates repetitive tasks such as building .jar files, running tests, or deploying the app. 
+
+Gradle uses Groovy or Kotlin scripts instead of XML (like Maven), which makes it faster and more flexible. 
+It also supports incremental builds, meaning it only rebuilds the parts of the project that changed, saving time. 
+
+In this project, Gradle is used for: 
+
+Manage dependencies (Spring Boot, Hibernate, Lombok, etc.) 
+
+Build and run the backend application 
+
+### 3.1.2 Hibernate + Spring Data JPA 
+
+Hibernate is an Object-Relational Mapping (ORM) tool that connects Java objects to relational database tables​ [10]​. 
+It automatically generates SQL queries from your Java code, so you don’t need to write raw SQL for CRUD operations. 
+
+Spring Data JPA builds on Hibernate to simplify database operations even further. 
+By defining repository interfaces, developers can perform complex queries and manage entities without writing SQL or boilerplate code. 
+
+In this project, Hibernate is used for: 
+
+Eliminates manual SQL query writing 
+
+Reduces boilerplate code 
+
+Manages entity relationships and transactions automatically 
+
+### 3.1.3 Lombok 
+
+Lombok is a Java library that reduces boilerplate code​ [11]​by automatically generating commonly used methods such as getters, setters, constructors, toString(), and equals/hashCode(). 
+
+It integrates with IDEs and the build system, allowing to write cleaner and shorter code while maintaining full functionality​ [12]​. 
+
+In this project, Lombok is used for: 
+
+Eliminates repetitive code for entity classes and other Java objects 
+
+Simplifies maintenance and improves readability 
+
+Speeds up development by reducing manual coding of boilerplate methods​ [11]​ 
+
+ 
+
+### 3.1.4 Mockito 
+
+Mockito is a popular Java library used for unit testing by creating mock objects​ [13]​. 
+Mocking allows to simulate the behavior of external dependencies such as databases, APIs, or services, so that tests can focus only on the component being tested​ [14]​. 
+
+In this project, Mockito is used for: 
+
+Eliminates the need to access real databases or external services during testing 
+
+Makes unit tests faster, more reliable, and isolated 
+
+Allows developers to control and verify interactions with dependencies 
+
+ 
+
+### 3.1.5 Spring Boot: 
+
+Spring Boot is a sub-framework derived from the Spring ecosystem. In the modern trend of separating the front-end and back-end layers, Spring Boot allows developers to build server-side applications quickly and efficiently. Its auto-configuration mechanism significantly reduces the need for manual setup and enhances development productivity​ [15]​ 
+
+Traditional Spring projects often required large and complex configuration files, but Spring Boot eliminates this problem by introducing an automated and lightweight configuration process. Through Spring Boot starters, the framework automatically manages the necessary dependencies for the application. With the help of build automation tools such as Maven or Gradle, developers can easily add essential modules, including web and data access components. This approach enables them to focus on implementing business functionality rather than spending time on extensive configuration tasks. 
+
+Spring Boot's microservices architecture enhances the scalability and maintainability of these applications, allowing for the seamless addition of microservices to meet evolving service requirements. 
+
+Spring Boot's role in creating a Service-Oriented Architecture (SOA)-based REST service API at the Atmospheric Radiation Measurement (ARM) Data Center showcases its utility in bridging the divide between frontend user interfaces and backend databases​ [16]​ 
+ 
+### 3.1.6 SLF4J: 
+
+The Simple Logging Facade ​[17]​ for Java, serves as a simple facade or abstraction for various logging frameworks. SLF4J allows the end-user to plug in the desired logging framework at deployment time ​[18]​. 
+
+In this project, SLF4J is used for: 
+
+SLF4J is facade and we can write code once but switch to another logging framework without changing any line of code. 
+
+Reduces coupling​ [19]​ between application and logging framework 
+
+### 3.1.7 Logback:  
+
+Logback is a logging framework that works perfectly with Spring-Boot applications​ [20]​. 
+
+In this project, Logback is used for: 
+
+Built-in support for SLF4J 
+
+### 3.1.8 PostgreSQL: 
+
+Several studies have compared relational databases in the context of e-learning and high-performance data management applications, often highlighting the advantages of PostgreSQL over conventional systems like MySQL. 
+
+Jeyaraj et al. (2022) proposed a system designed to promote the adoption of PostgreSQL by demonstrating its strengths and advantages compared to other relational databases, particularly MySQL ​[21]​. The authors highlight that PostgreSQL, as an object-relational database management system (ORDBMS), offers advanced SQL compliance and superior performance capabilities. However, they also noted that its complex textual interface and lack of beginner-friendly tools limit its widespread use. To address this, their study developed a visual and interactive learning platform that helps users understand PostgreSQL’s structure, query manipulation, and relational modeling. The research emphasizes PostgreSQL’s potential as the most advanced open-source RDBMS and its value for educational and industrial database systems. 
+
+Further substantiating this position, Salunke and Ouda (2024) conducted a comprehensive benchmarking study comparing the performance of PostgreSQL and MySQL under real-world, high-load scenarios. Their research introduced a Python-based benchmarking framework to evaluate query execution time, latency, and concurrent processing capabilities. Experimental results demonstrated that PostgreSQL achieved significantly lower latency than MySQL—up to faster in select queries and faster in conditional selects—while maintaining stable performance during simultaneous operations ​[22]​. These findings confirm PostgreSQL’s suitability for applications requiring low data latency and high concurrency, making it an optimal choice for large-scale backend systems such as learning platforms or continuous authentication environments. This collective body of research indicates a growing trend toward adopting PostgreSQL for scalable and educational database systems due to its superior architectural and performance advantages. 
+
+### 3.1.9 DBeaver: 
+
+DBeaver is a universal database management tool. DBeaver allows for easy data editing in a spreadsheet-like interface​ [23]​.  
+
+DBeaver was chosen for the Spring Boot-based development process to visualize and manage the database structure more efficiently. This tool significantly simplifies the processes of reviewing, editing, and managing database designs within the project. 
+
+### 3.1.10 Docker: 
+
+Mhatre (2023) examined the role of Docker and Kubernetes within microservices-based software architectures, emphasizing their contributions to scalability, flexibility, and reliability in modern development.​ [24]​ Docker ensures consistent runtime environments across development, testing, and production stages, eliminating deployment discrepancies, while Kubernetes provides automated orchestration, scaling, and load balancing for containerized applications. 
+
+In this project, however, Docker was preferred over Kubernetes because, although Kubernetes offers powerful orchestration capabilities for large-scale distributed systems, it introduces higher complexity, greater resource consumption, and longer setup time for small to medium-sized projects. Docker provides a simpler configuration, faster deployment, and sufficient scalability for the project’s backend and database services. Moreover, using Docker Compose, multiple services (e.g., Spring Boot backend and PostgreSQL database) can be easily linked within the same container network. 
+
+Thus, Docker was selected as the primary containerization technology to simplify deployment, ensure portability, and improve development efficiency. 
+
+### 3.1.11 Swagger: 
+
+Lama (2025) emphasizes in his study that API documentation is a critical component in software projects that directly impacts interteam communication and development efficiency.  
+
+He stated that traditional, static documentation methods lead to problems such as outdatedness, inconsistency, and lack of interaction, which in turn prolongs development time and leads to integration errors.  
+
+The study recommends the automated, standardized, and interactive documentation structure provided by Swagger to address these issues.  
+
+Swagger integrates with Java-based frameworks such as Spring Boot, automatically keeping API endpoints, request/response models, and data schemas up-to-date. 
+
+This approach both streamlines the flow of information between developers and enables new team members to quickly adapt to the system. 
+
+The study's results demonstrate that Swagger provides transparency, accuracy, and speed in API management and forms the foundation of interactive API ecosystems in modern software development​ [25]​. 
+
+### 3.1.12 Postman: 
+
+Kore et al. (2022) presented an overview of Postman, a leading platform for API testing and automation widely adopted by developers and enterprises​ [26]​ 
+
+The study outlines how traditional manual API testing methods fail to scale in modern software ecosystems where applications interact with hundreds of APIs simultaneously. 
+
+Postman simplifies this process by providing a graphical interface for designing, executing, and validating RESTful API requests (GET, POST, PUT, DELETE) while offering integrated support for headers, parameters, and authentication. 
+
+Additionally, the paper discusses Newman, Postman’s CI/CD add-on, which enables automated and continuous testing as part of DevOps pipelines. 
+
+Their implementation in a banking and financial services project demonstrated how Postman enhances collaboration, efficiency, and test repeatability, making it a valuable tool for verifying API reliability and security. 
+
+### 3.2 Chrome Extension with NLP-Based Flashcard Generation 
+
+Since most of our media consumption is done on browsers, it makes sense to embed our learning tools directly into the user’s web experience. The Chrome extension acts as the gateway between web content and Syntagma’s personalized language learning system. 
+
+### 3.2.1 Subtitle and Text Extraction 
+
+The extension will interface with video platforms and general websites to extract readable text content. 
+
+Technologies can be used: 
+
+yt-dlp: A command-line tool to download videos and subtitles from platforms like YouTube​ [27]​. 
+
+netflix-to-srt: A GitHub tool that allows subtitle extraction from Netflix videos​ [28]​. 
+
+Readability.js: Mozilla’s tool for cleaning articles by stripping cluttered HTML from web pages​ [29]​ 
+
+### 3.2.2 Dictionary Lookup and Interaction 
+
+Users can click or hover on words in subtitles or website text. The extension displays a pop-up with dictionary definitions, translations, and example usage. 
+
+### 3.2.3 NLP-Driven Flashcard Creation 
+
+This stage transforms selected or parsed sentences into high-quality flashcards using multiple NLP components: 
+
+a. Sentence Segmentation and Tokenization 
+
+wink-nlp: A fast JavaScript NLP library supporting sentence segmentation and word tokenization ​[30]​. 
+
+compromise.js: Provides tokenization, lemmatization, and POS tagging for browser environments ​[31]​. 
+
+b. Lemmatization and POS Tagging 
+
+These help reduce words to their root forms and identify their grammatical roles. 
+
+c. Frequency and Difficulty Filtering 
+
+SUBTLEX word lists will be used to filter low-frequency or less relevant vocabulary​ [32]​. 
+
+e. Named Entity Recognition (NER) 
+
+spaCy ​[33]​ (for Python) and compromise.js (for JavaScript) to filter out named entities that don’t require flashcard creation. 
+
+f. Audio Extraction and TTS Generation 
+
+Native audio can be extracted using yt-dlp. 
+
+If unavailable, synthetic audio can be generated using Google TTS​ [34]​. 
+
+### 3.3 Frontend and Design 
+
+### 3.3.1. User Interface (UI) Design and User Experience (UX) 
+
+The front-end design of mobile language learning applications is one of the most critical components directly affecting the user experience. The User Interface (UI) in these applications is not merely a visual element but a key factor that determines the effectiveness of the learning process ​[35]​. 
+
+Research on leading applications such as Duolingo, Memrise, Babbel, Busuu, and LingQ shows that all of them commonly adopt a philosophy of simple, user-friendly, and engagement-oriented design. The interfaces of these applications are mostly button-based, aiming to allow users to act quickly and intuitively during the learning process. Menu structures are intentionally kept minimal and guiding, thereby avoiding unnecessary distractions. 
+
+Each application establishes a unique identity through its distinctive color palette and iconography. This consistent visual theme strengthens user attachment to the application and reinforces visual coherence. 
+
+UI/UX design principles focus on avoiding complex transitions and information overload. Instead, designers prioritize visual elements that support learning: 
+
+Clear Icons: Symbols whose meaning is immediately comprehensible. 
+
+Consistent Typography: Font styles that enhance readability and reflect brand identity. 
+
+Intuitive Navigation: Components that enable users to easily reach their desired location. 
+
+Furthermore, instant feedback mechanisms play a vital role in the user experience. Users immediately see whether their answers are correct or incorrect, reinforcing learning through immediate response and repetition. This fast feedback loop creates an interactive and supportive learning environment ​[35]​. 
+
+### 3.3.2 Gamification and Motivation 
+
+Gamification is one of the most widely used strategies to enhance user motivation in mobile language learning applications. This approach integrates game-like elements into the learning process. 
+
+Key Gamification Elements: 
+
+Rewards and Points (XP): Ensures users see a tangible return for their efforts. 
+
+Badges and Achievements: Creates a sense of accomplishment upon reaching specific milestones. 
+
+Levels and Streaks: Establishes continuous progression and a habit of regular practice. 
+
+These elements increase both the frequency of engagement and the retention of acquired knowledge​ [36]​. Through gamification, users tend to open the app more frequently, set specific goals, and feel a sense of accomplishment upon completing them. These mechanisms provide immediate motivation in the short term, while aiding in the construction of sustainable learning habits over the long term. 
+
+Applications like Duolingo​ [1]​, Memrise​ [2]​, and Busuu​ [4]​ extensively apply these elements. For example, in Duolingo, users who practice daily without skipping sessions earn "streak" points or receive badges for completing milestones. These systems not only make learning enjoyable but also foster a positive emotional connection between the user and the app. 
+
+Significantly, gamification encourages voluntary engagement rather than forced participation. Studies have shown that voluntary users interact with language learning applications more frequently and for longer durations compared to mandatory users. This highlights that the inclusion of motivation-enhancing features is critical for maintaining long-term user engagement and consistent application use ​[36]​. 
+
+### 3.3.3 Personalization and Adaptive Learning 
+
+Personalization is another defining feature of modern mobile language learning applications. These systems analyze user data—such as learning habits, progress pace, and areas of strength or weakness—to create individualized recommendations, reminders, and review schedules​ [37]​. 
+
+This adaptive design allows each learner to control their own learning journey. For instance, LingQ enables learners to progress at their own pace while providing relevant vocabulary and content recommendations tailored to their interests and current proficiency level. This makes the learning experience more relevant and efficient​ [37]​. 
+
+Push Notifications also play a critical role in sustaining user engagement​ [38]​.  Regularly sent reminders encourage users to return to the app, helping maintain consistency in their learning routine. These features not only enhance user commitment but also help prevent interruptions in the learning process​ [37]​. 
+
+### 3.3.4. Accessibility and Mobile Learning Advantages 
+
+Mobile language learning apps make education flexible, personalized, and available anywhere​ [37]​. Unlike traditional classroom settings, Mobile-Assisted Learning allows users to study anytime using their smartphones or tablets. This is ideal, especially for individuals with limited time or restricted access to formal education​ [37]​. 
+
+A key benefit of mobile accessibility is ubiquitous access. Users can find learning opportunities even during short daily breaks, such as commuting. Apps like Duolingo and Memrise offer short "micro-lessons" that fit easily into busy routines. Furthermore, many applications support an offline mode, increasing inclusivity for users in areas with poor internet connectivity ​[37]​. 
+
+Finally, multimodal learning and push notifications sustain engagement. Combining text, audio, and visuals strengthens vocabulary and pronunciation ​[39]​, while reminders and progress tracking encourage consistent study habits ​[37]​. Overall, mobile accessibility enables a flexible, inclusive, and continuous approach to language learning. 
+
+ 
