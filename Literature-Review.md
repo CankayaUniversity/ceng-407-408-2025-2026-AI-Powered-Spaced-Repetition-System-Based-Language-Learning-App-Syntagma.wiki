@@ -7,7 +7,7 @@ To ensure users remember what they learn, the app uses a system called Spaced Re
 
 The application has two main parts: 
 
-1.  The Server (Backend): This robust system is built using reliable tools like Spring Boot and PostgreSQL (a high-performance database). The whole setup is packaged using Docker to ensure the app works consistently everywhere. 
+1.  **The Server (Backend):** This robust system is built using reliable tools like Spring Boot and PostgreSQL (a high-performance database). The whole setup is packaged using Docker to ensure the app works consistently everywhere. 
 
 2.  The User Interface and Content Tool: A Chrome Extension is used to extract subtitles and text from websites and video platforms. This extracted text is processed using Natural Language Processing (NLP) tools that automatically identify important words, filter out irrelevant content, and create high-quality, context-aware flashcards. 
 
