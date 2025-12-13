@@ -490,4 +490,86 @@ The project relies on a robust backend and specialized front-end components:
   </tr>
 </table>
 
+## 4. References
 
+​[1] | ​Duolingo, “Main Page,” [Online]. Available: https://tr.duolingo.com/. [Accessed 4 Nov 2025].
+
+​[2] | ​Memrise, “Memrise : Learn a Language,” [Online]. Available: https://www.memrise.com. [Accessed 11 Nov 2025].
+
+​[3] | ​Babbel, “Babbel – Language Learning,” [Online]. Available: https://www.babbel.com. [Accessed 11 Nov 2025].
+
+​[4] | ​Busuu, “Busuu: Learn Languages,” [Online]. Available: https://www.busuu.com. [Accessed 11 Nov 2025].
+
+​[5] | ​Rosetta Stone Ltd., “Rosetta Stone: Language Learning,” [Online]. Available: https://www.rosettastone.com. [Accessed 11 Nov 2025].
+
+​[6] | ​LingQ Inc., “LingQ – Language Learning App,” [Online]. Available: https://www.lingq.com. [Accessed 7 Nov 2025].
+
+​[7] | ​Anki, “What spaced repetition algorithm does Anki use?,” 2023. [Online]. Available: https://faqs.ankiweb.net/what-spaced-repetition-algorithm.html. [Accessed 4 Nov 2025].
+
+​[8] | ​SuperMemo Guru, “Three component model of memory,” [Online]. Available: https://supermemo.guru/wiki/Three-component_model_of_memory. [Accessed 27 Nov 2025].
+
+​[9] | ​Gradle, “Gradle User Manual,” [Online]. Available: https://docs.gradle.org/current/userguide/userguide.html. [Accessed 4 Nov 2025].
+
+​[10] | ​Hibernate, “Introduction to Hibernate ORM,” [Online]. Available: https://docs.hibernate.org/orm/7.1/introduction/html_single/. [Accessed 4 Nov 2025].
+
+​[11] | ​Amazon Web Services, “What Is Boilerplate Code?,” [Online]. Available: https://aws.amazon.com/what-is/boilerplate-code/. [Accessed 27 Nov 2025].
+
+​[12] | ​Baeldung, “Introduction to Project Lombok,” [Online]. Available: https://www.baeldung.com/intro-to-project-lombok. [Accessed 4 Nov 2025].
+
+​[13] | ​GeeksforGeeks, “Software Engineering \| Mock Introduction,” [Online]. Available: https://www.geeksforgeeks.org/software-engineering/software-engineering-mock-introduction/. [Accessed 27 Nov 2025].
+
+​[14] | ​Baeldung, “Mockito Annotations,” [Online]. Available: https://www.baeldung.com/mockito-annotations. [Accessed 4 Nov 2025].
+
+​[15] | ​C. A. H. A. a. M. P.-G. F. J. Palacios-Hidalgo, “Origins, concept and didactic applications – systematic review of literature (2012–2019),” Technology, Knowledge and Learning, vol. 25, no. 4, p. 853–879.
+
+​[16] | ​R. D. a. K. K. K. Guntupally, “Spring Boot based REST API to improve data quality report generation for big scientific data: ARM Data Center example,” in Proc. IEEE Int. Conf. Big Data, Seattle, WA, USA, 2018.
+
+​[17] | ​Wikipedia, “Facade pattern,” [Online]. Available: https://en.wikipedia.org/wiki/Facade_pattern. [Accessed 27 Nov 2025].
+
+​[18] | ​QOS.ch, “Name of Web Page:,” [Online]. Available: https://www.slf4j.org/manual.html. [Accessed 27 Nov 2025].
+
+​[19] | ​Wikipedia, “Coupling (computer programming),” [Online]. Available: https://en.wikipedia.org/wiki/Coupling_(computer_programming). [Accessed 2025 Nov 2025].
+
+​[20] | ​QOS.ch, “Logback Manual,” [Online]. Available: https://logback.qos.ch/manual/index.html. [Accessed 27 Nov 2025].
+
+​[21] | ​M. N. Jeyaraj, S. Sucharitharathna, C. Senarath, Y. Kanagaraj and I. Udayakumara, “Cognitive visual-learning environment for PostgreSQL,” arXiv, 2022.
+
+​[22] | ​S. V. Salunke and A. Ouda, “A performance benchmark for the PostgreSQL and MySQL databases,” Future Internet, vol. 16, no. 10, p. 382, 2024.
+
+​[23] | ​DBeaver Community, “DBeaver: Free Universal Database Tool,” [Online]. Available: https://dbeaver.io. [Accessed 27 Nov 2025].
+
+​[24] | ​A. L. Mhatre, “Microservices architecture using Docker and Kubernetes,” Int. J. for Multidisciplinary Research, vol. 5, no. 5, p. 1–8, 2023.
+
+​[25] | ​A. Lama, “Documenting APIs with Swagger: Enhancing Developer Experience,” International Journal of Science and Technology, vol. 15, no. 2, pp. 165-169, 2025.
+
+​[26] | ​P. P. Kore, M. J. Lohar, M. T. Surve and S. Jadhav, “API testing using Postman tool,” Int. J. Research in Applied Science and Engineering Technology, vol. 10, no. 12, p. 841–843, 2022.
+
+​[27] | ​y.-d. Developers, “yt-dlp: A Feature-Rich Video Downloader (Fork of youtube-dl),” GitHub, 2021. [Online]. Available: https://github.com/yt-dlp/yt-dlp. [Accessed 11 Nov 2025].
+
+​[28] | ​I. Bernat, “netflix-to-srt: Export Netflix subtitles to SRT format,” GitHub Repository, 2019. [Online]. Available: https://github.com/isaacbernat/netflix-to-srt. [Accessed 7 Nov 2025].
+
+​[29] | ​Mozilla, “Readability,” Github, [Online]. Available: https://github.com/mozilla/readability. [Accessed 7 11 2025].
+
+​[30] | ​Graype Systems, “WinkNLP – Developer Friendly NLP in Node.js,” WinkJS Documentation, 2023. [Online]. Available: https://winkjs.org. [Accessed 11 Nov 2025].
+
+​[31] | ​S. K. Small, “compromise.js,” Github, 2015. [Online]. Available: https://github.com/spencermountain/compromise.
+
+​[32] | ​B. N. M. Brysbaert, “SUBTLEXus: Word frequencies based on 51 million words from American English television subtitles,” Behavior Research Methods, vol. 41, no. 3, p. 978–990, 2009.
+
+​[33] | ​I. M. S. V. L. a. A. B. M. Honnibal, “spaCy: Industrial-strength Natural Language Processing in Python,” 2020. [Online]. Available: https://spacy.io. [Accessed 7 Nov 2025].
+
+​[34] | ​Google, “Text-to-Speech API,” Google, [Online]. Available: https://cloud.google.com/text-to-speech. [Accessed 11 Nov 2025].
+
+​[35] | ​X. Z. a. Y. G. D. He, “Mobile-assisted language learning: A review of recent developments,” Journal of Information Technology & Software Engineering, vol. 9, no. 2, p. 1–6, 2019.
+
+​[36] | ​M. W. Y. Reinders, “The effects of gamification on language learning: A study using a mobile language learning app,” Computer Assisted Language Learning, vol. 36, no. 2, p. 195–216, 2023.
+
+​[37] | ​R. Gafni, D. B. Achituv and G. J. Rachmani, “Learning foreign languages using mobile applications,” Journal of Information Technology Education: Research, vol. 16, p. 301–317, 2017.
+
+​[38] | ​R. B. a. J. Nielsen, “User Interface Design for Mobile Applications,” 2019 IEEE International Conference on Engineering, Technology and Innovation (ICE/ITMC), 2019.
+
+​[39] | ​O. Viberg and Å. Grönlund, “Mobile assisted language learning: A literature review,” 11th World Conf. Mobile and Contextual Learning (mLearn 2012), vol. 955, p. 9–16, Oct 2012.
+
+​[40] | ​A. Wohllebe, D.-S. Hübner, U. Radtke and S. Podruzsik, “Mobile Apps in Retail: Effect of Push Notification Frequency on App User Behavior,” Innovative Marketing, vol. 17, no. 2, p. 102–111, 2021.
+
+​[41] | ​B. Eisenman, Learning React Native: Building Native Mobile Apps with JavaScript, Sebastopol, CA, USA: O’Reilly Media, 2016.
