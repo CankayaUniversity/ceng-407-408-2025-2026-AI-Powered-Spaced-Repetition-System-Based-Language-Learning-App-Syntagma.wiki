@@ -50,7 +50,7 @@ AI Integration: translation, example sentence generation.
 
 ## Feature Breakdown 
 
-### Chrome   Extension 
+**Chrome   Extension**
 
 1. Content Parser 
 
@@ -64,9 +64,9 @@ AI Integration: translation, example sentence generation.
 
 &emsp; &emsp; A pop-up interface when words are hovered or clicked, displaying the dictionary definition and “Create a flashcard” button. 
 
-### NLP Engine
+**NLP Engine**
 
-1. ### Text Processing
+1. **Text Processing**
 &emsp; &emsp; The module is responsible for ingesting raw text from the content parser.
 
 * Tokenization 
@@ -81,7 +81,7 @@ AI Integration: translation, example sentence generation.
 
 &emsp; &emsp; Identifies and separates common grammatical structures (like “the”,” at”,” is”) to focus difficulty scoring on substantive vocabulary. 
 
-2. ### Language Configuration Layer
+2. **Language Configuration Layer**
 
 Abstracts language-specific logic to allow for future scalability (e.g., switching Target Language from English to Spanish). 
 
@@ -89,7 +89,7 @@ Abstracts language-specific logic to allow for future scalability (e.g., switchi
 
 ### Backend 
 
-1. ### APIs
+1. **APIs**
 
 * Authentication & Users 
 
@@ -142,7 +142,7 @@ preferences are always protected and managed by the correct authenticated user.
 
 &emsp; &emsp; To sync [2] necessary SRS data from offline mode. It does not create a new flashcard because offline mode is only available for mobile app and mobile app does not create flashcards. 
 
-2. ### Database
+2. **Database**
 
 Relational SQL database that stores users, flashcards, reviews, sync [2] changes and media references. The database stores: 
 
@@ -170,7 +170,7 @@ Relational SQL database that stores users, flashcards, reviews, sync [2] changes
 
 * References for media data for the cards
 
-3. ### SRS [1]
+3. **SRS [1]**
 
 * SRS Scheduling Algorithm (FSRS or SM-2) 
 
@@ -178,7 +178,7 @@ Relational SQL database that stores users, flashcards, reviews, sync [2] changes
 
 * Date for the next review calculation 
 
-4. ### Logging
+4. **Logging**
 
 We have a logging feature to track application behavior, debug issues, and monitor errors. 
 
@@ -190,7 +190,7 @@ Technologies used:
 
 ### Mobile App
 
-1. ### SRS [1] Review Experience 
+1. **SRS [1] Review Experience**
 
 It is the heart of the application, built upon the FSRS algorithm. 
 
@@ -200,13 +200,13 @@ It is the heart of the application, built upon the FSRS algorithm.
 
 * **Operation:** The user flips the card and selects how well they know it. This feedback allows the algorithm (FSRS) to calculate the next review time. 
 
-2. ### Flashcard Viewer 
+2. **Flashcard Viewer**
 
 The card detail screen provides the user with all information about the word in an integrated manner. 
 
 * **Context:** It displays not just the meaning of the word, but also its usage within an example sentence and its translation on the same screen. 
 
-3. ### Dashboard 
+3. **Dashboard** 
 
 It is the main screen that motivates the user. 
 
@@ -214,13 +214,13 @@ It is the main screen that motivates the user.
 
 * **Design:** Clear icons and easy-to-read fonts are used to increase readability.
 
-4. ### Meaning / Dictionary Integration 
+4. **Meaning / Dictionary Integration**
 
 It is the feature that allows looking up words without leaving the application.
 
 * When the user clicks on an unknown word in a subtitle or text, the meaning and usage examples open in a "popup" window. 
 
-5. ###Gamification 
+5. **Gamification**
 
 Game-like elements are used to increase motivation.
 
@@ -228,7 +228,7 @@ Game-like elements are used to increase motivation.
 
 * **Badges:** Achievement-based rewards that are unlocked when users reach specific proficiency levels. Each badge represents a clearly defined level (e.g., A2, B1), and the system visually indicates the user’s current progress within that level, such as 60% completion toward B1. This helps users understand both their current level and how close they are to the next one. 
 
-6. ### Push Notifications
+6. **Push Notifications**
 
 Reminders that call the user back to the application.
 
@@ -236,7 +236,7 @@ Reminders that call the user back to the application.
 
 * **Frequency Setting:** Since sending notifications too frequently causes users to uninstall the app, they are sent at a non-intrusive frequency (less than 3 per day). 
 
-7. ### Offline Review Support
+7. **Offline Review Support**
 
 Allows studying even without the internet. 
 
