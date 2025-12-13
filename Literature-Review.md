@@ -117,9 +117,9 @@ In FSRS, these three values are collectively called the "memory state". The valu
 
 ## 3. System Architecture Components: 
 
- **Backend System**: 
+### 3.1 Backend System 
 
-### 3.1.1 Gradle 
+**Gradle** 
 
 Gradle is a build automation tool used to compile, test, and package Java projects (like Spring Boot applications)​ [9]​. 
 It manages dependencies — the external libraries your project needs — and automates repetitive tasks such as building .jar files, running tests, or deploying the app. 
@@ -133,7 +133,7 @@ Manage dependencies (Spring Boot, Hibernate, Lombok, etc.)
 
 Build and run the backend application 
 
-### 3.1.2 Hibernate + Spring Data JPA 
+**Hibernate + Spring Data JPA**
 
 Hibernate is an Object-Relational Mapping (ORM) tool that connects Java objects to relational database tables​ [10]​. 
 It automatically generates SQL queries from your Java code, so you don’t need to write raw SQL for CRUD operations. 
