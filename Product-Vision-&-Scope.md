@@ -246,31 +246,31 @@ Allows studying even without the internet.
 
 ### User Stories 
 
-**1- Teacher:**
+**1. Teacher:**
 
 As a teacher teaching English, I want to keep track of my students known words, so that I can assess their comprehension levels and assign reading material accordingly.  
 
 <br>
 
-**2- Self-taught learner:** 
+**2. Self-taught learner:** 
 
 As a self-taught learner, I want to have instant translations available for words I do not know, so that I can understand the plot and learn passively. 
 
 <br>
 
-**3- Commuter Learner:**
+**3. Commuter Learner:**
 
 As a learner that commutes for hours, I want to open my phone and review my flashcards, so that I can study during my downtime. 
 
 <br> 
 
-**4- Busy Professional:**
+**4. Busy Professional:**
 
 As a busy user, I want quick daily notifications that remind me to review so I don’t break my learning streak. 
 
 <br>
 
-**5- Power User:** 
+**5. Power User:** 
 
 As a dedicated learner, I want my data to sync across devices so that I can study seamlessly on Chrome and mobile application. 
 
