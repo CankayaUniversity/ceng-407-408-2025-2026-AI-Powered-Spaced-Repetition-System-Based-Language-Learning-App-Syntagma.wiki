@@ -232,4 +232,13 @@ The selected knowledge status shall be stored in the backend system and synchron
 ### Mobile App
 
 ![alt](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-AI-Powered-Spaced-Repetition-System-Based-Language-Learning-App-Syntagma/blob/main/Documents/mobile%20app.png?raw=true)
- 
+
+## DFDs
+
+### Level 0
+
+![alt](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-AI-Powered-Spaced-Repetition-System-Based-Language-Learning-App-Syntagma/refs/heads/main/Documents/Level%200.jpg)
+
+### level 1
+
+![alt](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-AI-Powered-Spaced-Repetition-System-Based-Language-Learning-App-Syntagma/refs/heads/main/Documents/Level%201.jpg)
