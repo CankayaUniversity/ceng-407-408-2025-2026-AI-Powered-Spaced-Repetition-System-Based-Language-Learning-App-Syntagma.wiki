@@ -112,7 +112,9 @@ Stability (S): The time, in days, required for R to decrease from 100% to 90%. F
 
 Difficulty (D): The inherent complexity of a particular information. It represents how difficult it is to increase memory stability after a review. 
 
-In FSRS, these three values are collectively called the "memory state". The value of R changes daily, while D and S change only after a card has been reviewed. Each card has its own DSR values, in other words, each card has its own memory state. To accurately estimate the DSR values, FSRS analyzes the user's review history and uses machine learning to find parameters that provide the best fit to the review history. 
+In FSRS, these three values are collectively called the "memory state". The value of R changes daily, while D and S change only after a card has been reviewed. Each card has its own DSR values, in other words, each card has its own memory state. To accurately estimate the DSR values, FSRS analyzes the user's review history and uses machine learning to find parameters that provide the best fit to the review history.
+
+Beyond the theoretical explanation of FSRS, practical software implementations are also available. Java-FSRS, developed by the Open Spaced Repetition project, is an open-source Java library that enables developers to implement the Free Spaced Repetition Scheduler in Java-based systems. The library includes essential components such as Scheduler, Card, Rating, and ReviewLog, and supports configurable settings including desired retention, learning and relearning steps, maximum interval, and fuzzing. This makes Java-FSRS​ [42]​ particularly relevant for backend architectures based on Java and Spring Boot, as it provides a direct and reusable implementation of the FSRS scheduling logic. 
 
 ## 3. System Architecture Components: 
 
@@ -573,3 +575,5 @@ The project relies on a robust backend and specialized front-end components:
 ​[40] | ​A. Wohllebe, D.-S. Hübner, U. Radtke and S. Podruzsik, “Mobile Apps in Retail: Effect of Push Notification Frequency on App User Behavior,” Innovative Marketing, vol. 17, no. 2, p. 102–111, 2021.
 
 ​[41] | ​B. Eisenman, Learning React Native: Building Native Mobile Apps with JavaScript, Sebastopol, CA, USA: O’Reilly Media, 2016.
+
+[42] ​Open Spaced Repetition, “java-fsrs: Free Spaced Repetition Scheduler implementation in Java,” GitHub, [Online]. Available: https://github.com/open-spaced-repetition/java-fsrs. [Accessed 20 March 2026]. 
