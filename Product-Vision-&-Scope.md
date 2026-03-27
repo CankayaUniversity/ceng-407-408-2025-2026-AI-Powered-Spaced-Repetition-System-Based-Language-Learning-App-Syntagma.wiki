@@ -62,7 +62,75 @@ AI Integration: translation, example sentence generation.
 
 3. Intuitive and non-obtrusive UI 
 
-&emsp; &emsp; A pop-up interface when words are hovered or clicked, displaying the dictionary definition and “Create a flashcard” button. 
+&emsp; &emsp; A pop-up interface when words are hovered or clicked, displaying the dictionary definition and “Create a flashcard” button. Audio pronunciation button (Free Dictionary API with Web Speech API fallback), AI action buttons (explain word in context, explain sentence grammar, translate sentence), Quick-link buttons to external dictionaries. Word status controls (Unknown, Learning, Known, Ignored)
+
+4. Level Assesment Quiz
+
+&emsp; &emsp; The extension supports a learner proficiency level setting (Beginner, Elementary, Intermediate, Upper-Intermediate, Advanced). This level is used to adapt AI explanation depth and vocabulary prioritization. A structured level assessment quiz allows new users to determine their starting proficiency level by testing recognition of words drawn from frequency-ranked and CEFR-classified vocabulary lists (A1–C2), placing them at the appropriate level automatically. 
+
+5. Comprehension Analitics
+
+&emsp; &emsp; On each page parse, the extension calculates a comprehension score using the formula: <br> <b>comprehension% = ((known + 0.5 × learning) / total) × 100 </b><br> Results are displayed in the header bar with a donut chart and a level badge (Beginner → Native). Beyond the overall score, the system performs i+1 analysis identifying sentences that contain exactly one unknown word, which represent optimal acquisition opportunities.
+
+6. Hotkeys
+
+&emsp; &emsp; The extension provides a comprehensive keyboard shortcut system across reading and video modes: 
+
+Reading Mode: 
+
+- Alt+A — Toggle word overlays (parse / remove) 
+
+- Alt+T — Toggle inline translations 
+
+- Alt+S — Dictionary lookup for selected text 
+
+- 1 / U — Mark word as Unknown 
+
+- 2 / T — Mark word as Learning 
+
+- 3 / K — Mark word as Known 
+
+- 4 / I — Mark word as Ignored 
+
+- Q — Quick flashcard creation 
+
+- E — Open Advanced Card Creator for the selected word 
+
+- Ctrl+X — Cancel card creation 
+
+- Esc — Close popup 
+
+Video Mode: 
+
+- ← / A — Previous subtitle, → / D — Next subtitle 
+
+- ↓ / S — Replay current subtitle 
+
+- Alt+← / Alt+→ — Seek backward/forward 5 seconds 
+
+- R — Show/hide all subtitles 
+
+- ↑ / W — Toggle target subtitle visibility 
+
+- Shift+↑ / Shift+W — Toggle secondary subtitle visibility 
+
+- B — Bookmark active subtitle cue 
+
+- C — Copy subtitle text to clipboard 
+
+- G — Show/hide subtitle browser 
+
+- N — Look up next unknown word in active subtitles 
+
+7. LLM integration
+
+&emsp; &emsp; The extension integrates with large language models. All AI requests are one-shot (non-conversational) and streamed back to the popup in real-time for low perceived latency. Three distinct AI functions are available:  
+
+- Explain Word in Context — Given the selected word, its containing sentence, and the user's proficiency level, returns a short Turkish meaning in context, the English part of speech, a usage note, and common confusion points for Turkish learners, etc. 
+- Explain Sentence Grammar — Provides a structured breakdown of the full sentence: segment-by-segment meaning, grammar structure, tense justification, and Turkish learner tips. 
+- Translate Sentence — Returns a natural Turkish translation, a literal word for-word translation, and an optional alternative phrasing. 
+
+All prompts are parameterized with the user's learner level to ensure explanations are appropriately scoped. 
 
 ### NLP Engine
 
