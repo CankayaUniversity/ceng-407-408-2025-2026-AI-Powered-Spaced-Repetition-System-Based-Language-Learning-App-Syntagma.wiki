@@ -19,19 +19,36 @@ FR 1.7 Subtitle Hiding/Blurring: The user shall be able to toggle a blur effect 
 FR 1.8 Auto-Pause: The video player shall automatically pause at the end of every sentence, if the “Auto-Pause” setting is on. 
 
 FR 1.9 Sentence Navigation: The user shall be able to press hotkeys to seek exactly to the start or end timestamp of the current, previous, next subtitle line. 
+
+FR 1.10 Comprehension Score: The extension shall calculate and display a comprehension score (0–100%) for the active page using the formula ((known +  0.5 × learning) / total) × 100, presented with a level badge ranging from Beginner to Native.
+
+FR 1.11 Page Analysis: On page load, the extension shall traverse the DOM of the active tab, identify text nodes, and send the text to the parser engine. 
+
+FR 1.12 Syntax Highlighting: The system shall highlight words with specific CSS classes based on the user’s knowledge status. 
+
+FR 1.13 Hover Logic: Hovering over any parsed word shall trigger a popup menu without requiring a click. 
  
-
-FR 1.10 Page Analysis: On page load, the extension shall traverse the DOM of the active tab, identify text nodes, and send the text to the parser engine. 
-
-FR 1.11 Syntax Highlighting: The system shall highlight words with specific CSS classes based on the user’s knowledge status. 
-
-FR 1.12 Hover Logic: Hovering over any parsed word shall trigger a popup menu without requiring a click. 
+FR 1.14 Card Creation: The user shall be able to create a flashcard directly from the Video Overlay or Dictionary Popup with a single button press. 
  
-FR 1.13 Card Creation: The user shall be able to create a flashcard directly from the Video Overlay or Dictionary Popup with a single button press. 
- 
-FR 1.14 Frequency Lists: The user shall be able to select a frequency list to determine how important the word is to learn. 
+FR 1.15 Frequency Lists: The user shall be able to select a frequency list to determine how important the word is to learn. 
 
-FR 1.15 Ignore List: The user shall be able to ignore certain words so that it doesn’t show up as an unknown word. 
+FR 1.16 Ignore List: The user shall be able to ignore certain words so that it doesn’t show up as an unknown word. 
+
+FR 1.17 Inline Translations: The extension shall render Turkish translations directly above each English word on the page, toggleable by the user at any time via the header bar or keyboard shortcut. 
+ 
+FR 1.18 i+1 Sentence Detection: The extension shall identify and visually highlight sentences containing exactly one unknown word, surfacing optimal vocabulary acquisition opportunities for the user. 
+ 
+FR 1.19 Dictionary Quick-Links: The word popup shall provide one-click links that open the selected word in external reference sources. 
+
+FR 1.20 AI Word Explanation: The extension shall send the selected word, it containing sentence, and the user's proficiency level to an LLM and display a context-aware explanation including the Turkish meaning, English part of speech, and a usage note for Turkish learners.
+
+FR 1.21 AI Sentence Grammar Breakdown: The extension shall request a structured grammatical analysis of the active sentence from an LLM, returning a segment-by-segment meaning, grammar structure identification, tense justification, and Turkish learner tips. 
+
+FR 1.22 AI Sentence Translation: The extension shall request an LLM translation of the active sentence and display a natural Turkish translation alongside a literal word-for-word alternative. 
+
+FR 1.23 Subtitle Timing Offset: The user shall be able to manually adjust the synchronization timing of both the target and secondary subtitle tracks in milliseconds to compensate for drift between audio and captions. 
+
+FR 1.24 Word-Click Pausing: The video player shall automatically pause when the user interacts with a word in the subtitle overlay, and optionally resume after a configurable delay once the interaction ends. 
 
 ### NLP
 
