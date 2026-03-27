@@ -218,7 +218,6 @@ FR 4.14: Flashcard Update and Deletion
 The mobile application shall allow users to update and delete previously created flashcards. 
 Updated or deleted flashcards shall be reflected in the backend system and synchronized across all platforms. 
  
- 
 FR 4.15: Flashcard Knowledge Status Tracking  
 The mobile application shall allow users to assign a knowledge status to each flashcard as “known,” “learning,” “unknown,” or “ignored.” 
 The selected knowledge status shall be stored in the backend system and synchronized across all platforms. 
