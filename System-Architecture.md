@@ -222,22 +222,17 @@ Notification frequency shall be configurable by the user and limited to a non-in
 FR 4.11: Local Data Storage  
 The mobile application shall store flashcards, review history, and synchronization-related data locally on the device to support offline usage. 
   
-FR 4.12: Synchronization and Error Handling ???? 
+FR 4.12: Synchronization and Error Handling
 The mobile application shall be able to detect errors that occur during synchronization. 
 When the connection is restored, failed synchronization operations shall be retried automatically. 
 User progress shall not be lost due to temporary connectivity issues. 
- 
-FR 4.13: Limited Flashcard Creation via Mobile Application  
-The mobile application shall allow users to create new flashcards by selecting unknown words within the example sentence or description text of an existing flashcard. 
-Flashcards created via the mobile application shall be saved to the backend system and synchronized across all platforms. 
-  
-FR 4.14: Flashcard Update and Deletion  
-The mobile application shall allow users to update and delete previously created flashcards. 
-Updated or deleted flashcards shall be reflected in the backend system and synchronized across all platforms. 
- 
-FR 4.15: Flashcard Knowledge Status Tracking  
+
+FR 4.13: Flashcard Knowledge Status Tracking 
 The mobile application shall allow users to assign a knowledge status to each flashcard as “known,” “learning,” “unknown,” or “ignored.” 
 The selected knowledge status shall be stored in the backend system and synchronized across all platforms. 
+
+FR 4.14: Gamification – Mascot Customization and Rewards System           
+Users shall unlock and equip mascot accessories, such as clothes and glasses, as rewards for achieving point milestones and maintaining daily streaks. 
 
 ## Use Case Diagrams
 
