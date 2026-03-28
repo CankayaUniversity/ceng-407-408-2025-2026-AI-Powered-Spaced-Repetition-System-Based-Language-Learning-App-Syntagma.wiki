@@ -222,12 +222,12 @@ Notification frequency shall be configurable by the user and limited to a non-in
 FR 4.11: Local Data Storage  
 The mobile application shall store flashcards, review history, and synchronization-related data locally on the device to support offline usage. 
   
-FR 4.12: Synchronization and Error Handling
+FR 4.12: Synchronization and Error Handling <br>
 The mobile application shall be able to detect errors that occur during synchronization. 
 When the connection is restored, failed synchronization operations shall be retried automatically. 
 User progress shall not be lost due to temporary connectivity issues. 
 
-FR 4.13: Flashcard Knowledge Status Tracking 
+FR 4.13: Flashcard Knowledge Status Tracking <br>
 The mobile application shall allow users to assign a knowledge status to each flashcard as “known,” “learning,” “unknown,” or “ignored.” 
 The selected knowledge status shall be stored in the backend system and synchronized across all platforms. 
 
