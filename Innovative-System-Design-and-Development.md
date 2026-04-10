@@ -41,3 +41,191 @@ System uses Java implementation of the FSRS Algorithm, the modern standard recen
 * JWT: Auth endpoints distribute JWT tokens; JwtAuthenticationFilter validates and bridges the user identity tightly to all secured resources. 
 * GlobalExceptionHandler: Provides uniform JSON-formatted error responses for EntityNotFound, Validation failures, and generic uncaught exceptions.
 
+## 3. Browser Extension
+### 3.1 Purpose and Scope
+This section defines implementation details of the Syntagma browser extension under the extension/ directory.
+<br>Covered areas:
+* Runtime architecture and component boundaries
+* Build and packaging pipeline
+* Core data and storage contracts
+* Messaging and event-driven communication
+* Content parsing and overlay logic
+* Subtitle capture and video interaction subsystem
+* Flashcard, dictionary, AI, and backend integration points
+* Test status and operational constraints
+### 3.2 System Context
+The extension is a Chrome Manifest V3 client that supports English learning for Turkish-speaking users by:
+* tokenizing and lemmatizing page text
+* applying word-level knowledge overlays
+* showing contextual word popups
+* capturing and processing subtitles
+* creating flashcards and syncing learning state
+
+Execution contexts:
+
+* Background Service Worker
+* Content Script Runtime
+* Extension Pages (Popup / Options / Card Creator)
+* Injected Netflix Page-Context Interceptor
+### 3.3 Technology Stack
+* Language: TypeScript [10] 
+* UI: React 19, React DOM 19 [11]
+* Build: Vite 8, Rollup outputs [12]
+* Extension Standard: Chrome Manifest V3 [13]
+* Testing: Vitest [14]
+* NLP support: compromise [15] 
+* Utilities: uuid [16], lz-string [17], react-markdown [18] 
+### 3.4 Runtime Architecture
+### 3.4.1 Background Layer
+Responsibilities:
+* process runtime message commands
+* persist settings and lexical state
+* orchestrate AI calls and stream chunks to tabs
+* lookup translations from IndexedDB dictionary
+* sync word status and flashcards to backend API
+* create and handle extension context menu
+* open options and card-creator popup windows
+
+Notable implementation behaviour:
+
+* dictionary population starts on worker startup
+* keep-alive interval using chrome.runtime.getPlatformInfo
+* message sender ID verification against own extension ID
+* setting/status broadcasts to all tabs
+### 3.4.2 Shared Layer
+Responsibilities:
+* central type definitions
+* typed message envelopes
+* storage helpers with defaults
+* frequency table initialization and lookups
+* lemmatization and irregular normalization cache
+### 3.4.3 Content Layer
+Responsibilities:
+* parse lifecycle orchestration
+* token extraction and overlay rendering
+* toolbar UI and page analysis
+* popup-based word actions
+* video subtitle overlay and transcript interactions
+### 3.4.4 Extension Pages Layer
+Responsibilities:
+* quick activation toggle and entry actions
+* configurable settings UI
+* word browser and flashcard management UI
+* dedicated advanced card creation window
+### 3.5 Core Data Model
+### 3.5.1 User settings
+Stored at chrome.storage.local.userSettings. Includes:
+* parsing/display preferences
+* reader preferences
+* video subtitle behaviour and interaction timing
+* AI model/key configuration
+* integration endpoints (backend)
+### 3.5.2 Lexeme state
+Stored at chrome.storage.local.lexemes.
+* Schema key: lemma
+* Schema value: LexemeEntry Tracks status, metadata, timestamps, translation/audio fields, frequency data.
+### 3.5.3 Flashcards
+Stored at chrome.storage.local.flashcards as FlashcardPayload list. Created in popup/card-creator flows and synced to backend.
+### 3.5.4 Dictionary store
+IndexedDB local dictionary is used for storage of the dictionaries.
+### 3.6 Message Contract and Communication
+Message model is command-response with async handling.
+
+Extension command groups include:
+* settings get/set
+* single and bulk word status updates
+* dictionary and audio lookup
+* AI requests (word/sentence explanation, translation)
+* flashcard create/export
+* options/card creator window actions
+
+Background event groups include:
+
+* AI stream chunk/done/error
+* status changed notifications
+* settings updated notifications
+### 3.7 Page Parsing and Overlay Pipeline
+### 3.7.1 Parsing flow
+* TreeWalker traversal over document text nodes
+* skipped tag and hidden element filtering
+* regex tokenization for English-like tokens
+* lemmatization and frequency enrichment
+* status mapping from lexeme state
+* chunked processing with requestIdleCallback fallback
+### 3.7.2 Overlay injection
+* sentence wrappers: span.syn-sentence
+* word wrappers: span[data-syn="lemma"]
+* status class assignment (unknown/learning/known/ignored)
+* optional inline TR translation tags
+* scoped style injection and sentence-hover highlight behavior
+### 3.7.3 User interaction logic
+* click word to open popup
+* shift-mode to pass clicks through overlays
+* keyboard shortcuts (Alt+A, Alt+T, Alt+S, E, Esc, etc.)
+* SPA navigation handling for YouTube and Netflix
+### 3.8 Word Popup and Learning Actions
+Word popup supports:
+* status updates
+* dictionary translation display
+* frequency badge
+* word audio playback (API URL or speech synthesis fallback)
+* AI commands:
+&nbsp;&nbsp;&nbsp;&nbsp; <br>* explain word in sentence context
+&nbsp;&nbsp;&nbsp;&nbsp; <br>* explain sentence grammar
+&nbsp;&nbsp;&nbsp;&nbsp; <br>* translate sentence
+* quick flashcard creation
+
+Streaming behavior:
+
+* background dispatches chunked responses by requestId
+* popup aggregates until done/error event
+### 3.9 Video Subsystem (YouTube/Netflix)
+### 3.9.1 Mounting strategy
+Video overlay mounts on document.body using fixed-position host to avoid player-overlay pointer-event conflicts.
+### 3.9.2 Subtitle capture sources
+
+YouTube sequence:
+* timedtext API formats
+* InnerTube/player-response extraction
+* textTracks fallback
+
+Netflix sequence:
+
+* page-context interception of fetch/XHR
+* manifest parsing for subtitle chunk URLs
+* TTML chunk aggregation
+* unified cue dispatch + DOM cache recovery path
+### 3.9.3 Synchronization model
+* YouTube auto-offset detection for subtitle alignment
+* native subtitle layers hidden when extension subtitles are active
+### 3.9.4 Interaction capabilities
+* clickable subtitle words with popup integration
+* multiple auto-pause modes
+* silent-gap scene-skip strategies
+* subtitle import (SRT/VTT)
+* Netflix-safe seek via injected internal API
+### 3.10 Integrations
+### 3.10.1 Dictionary audio API
+We used Dictionary audio API  as default voice: https://api.dictionaryapi.dev/api/v2/entries/en/{word}
+### 3.10.2 Backend sync
+Default base fallback: https://syntagma.omerhanyigit.online/
+
+Used for:
+* word knowledge sync (single and batch)
+* flashcard create/list/delete flows
+### 3.11 Storage and Persistence Summary
+chrome.storage.local keys:
+* userSettings
+* Flashcards and comprehensionStats are kept in local chrome storage for testing.
+
+IndexedDB:
+
+* SyntagmaDictionaryDB/translations for dictionary lookup
+### 3.12 Testing and Quality Status
+Automated test files include:
+* src/App.test.tsx
+* src/content/youtube-subtitles.test.ts
+* src/content/video/subtitle-capture.test.ts
+
+### 3.13 Operational Notes and Known Limitations
+* dictionary.json is not currently present in extension/ workspace root, it needs to be added into the workspace directory manually.
