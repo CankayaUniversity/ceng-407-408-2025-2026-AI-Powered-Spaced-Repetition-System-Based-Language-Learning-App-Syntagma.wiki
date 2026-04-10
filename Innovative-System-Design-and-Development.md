@@ -267,3 +267,48 @@ The Backend provides a secure, high-performance environment using Spring Boot an
 The Browser Extension serves as a data-entry point, with custom video-overlay injections to turn everyday web browsing and media consumption into active-learning opportunities. <br>Finally, the 
 Mobile Application ensures that the learning process remains continuous and accessible, utilizing a modular React Native architecture to deliver a smooth, cross-platform review experience.
 
+## 6. References
+
+[1] S. Contributors, “Spring Boot Reference Documentation,” Spring, [Online]. Available: https://docs.spring.io/spring-boot/index.html. [Accessed 10 April 2026]. 
+
+[2] The PostgreSQL Global Development Group, “PostgreSQL Documentation,” PostgreSQL, [Online]. Available: https://www.postgresql.org/docs/. [Accessed 10 April 2026]. 
+
+[3] S. Contributors, “Jwt (Spring Security API),” Spring, [Online]. Available: https://docs.spring.io/spring-security/site/docs/current/api/org/springframework/security/oauth2/jwt/Jwt.html. [Accessed 10 April 2026]. 
+
+[4] SmartBear Software, “OpenAPI Specification,” Swagger, [Online]. Available: https://swagger.io/docs/specification/v3_0/about/. [Accessed 10 April 2026]. 
+
+[5] I. Postman, “Postman Introduction,” Postman Learning Center, [Online]. Available: https://learning.postman.com/docs/introduction/overview. [Accessed 10 April 2026]. 
+
+[6] Gradle Inc., “Gradle User Manual,” Gradle, [Online]. Available: https://docs.gradle.org/current/userguide/userguide.html. [Accessed 10 April 2026]. 
+
+[7] Red Hat, Inc., “Hibernate ORM User Guide,” Hibernate, [Online]. Available: https://docs.hibernate.org/orm/current/userguide/html_single/. [Accessed 10 April 2026]. 
+
+[8] o.-s.-r. Contributors, “fsrs4anki: A modern Spaced Repetition algorithm,” GitHub, [Online]. Available: https://github.com/open-spaced-repetition/fsrs4anki. [Accessed 10 April 2026]. 
+
+[9] open-spaced-repetition Contributors, “rs-fsrs-java: Java bindings for rs-fsrs,” GitHub, [Online]. Available: GitHub. https://github.com/open-spaced-repetition/rs-fsrs-java. [Accessed 10 April 2026]. 
+
+[10] Microsoft, “TypeScript: JavaScript With Syntax For Types,” [Online]. Available: https://www.typescriptlang.org/. [Accessed 10 April 2026]. 
+
+[11] Meta Platforms, Inc., “React: The library for web and native user interfaces,” React, [Online]. Available: https://react.dev/. [Accessed 10 4 2026]. 
+
+[12] E. Y. a. V. Contributors., “Vite: Next Generation Frontend Tooling,” Vite, [Online]. Available: https://vite.dev/. [Accessed 10 April 2026]. 
+
+[13] Google, “Manifest V3,” Chrome Developers, [Online]. Available: https://developer.chrome.com/docs/extensions/mv3/. [Accessed 10 April 2026]. 
+
+[14] V. Contributors, “Vitest: A blazing fast unit test framework powered by Vite,” Vitest, [Online]. Available: https://vitest.dev/. [Accessed 10 April 2026].[15] S. Kelly, “compromise: modest natural-language processing,” GitHub, [Online]. Available:
+https://github.com/spencermountain/compromise. [Accessed 10 April 2026].
+
+[16] uuid Contributors, “uuid,” npm, [Online]. Available:
+https://www.npmjs.com/package/uuid. [Accessed 10 April 2026].
+
+[17] Pieroxy, “lz-string,” npm, [Online]. Available: https://www.npmjs.com/package/lz-string.
+[Accessed 10 4 2026].
+
+[18] r. Contributors, “react-markdown,” npm, [Online]. Available:
+https://www.npmjs.com/package/react-markdown. [Accessed 10 April 2026].
+
+[19] I. Meta Platforms, “React Native: A framework for building native apps using React,” React
+Native, [Online]. Available: https://reactnative.dev/. [Accessed 10 April 2026].
+
+[20] Expo, “Expo Documentation,” Expo, [Online]. Available: https://docs.expo.dev/.
+[Accessed 10 April 2026].
