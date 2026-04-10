@@ -229,3 +229,33 @@ Automated test files include:
 
 ### 3.13 Operational Notes and Known Limitations
 * dictionary.json is not currently present in extension/ workspace root, it needs to be added into the workspace directory manually.
+
+## 4. Mobile Application
+### 4.1 Purpose and Scope
+Syntagma has a mobile application developed within the Expo ecosystem that optimizes the language learning process based on Spaced Repetition System (SRS) principles. The application aims to facilitate the transfer of vocabulary into long-term memory through its academic-focused design and machine-learning-supported algorithms. Focusing initially on the English-Turkish language pair, the project offers a sustainable study discipline by reducing cognitive load through visual narratives and gamification elements.
+### 4.2 Architecture
+The application is built on React 19 and React Native [19] 0.81 technologies within the Expo [20] ecosystem, offering cross-platform support (iOS/Android).
+* Modular Structure: Navigation management is structured in a hierarchical model (Authentication Stack, Bottom Tab Navigator, and Operational Stack) utilizing the React Navigation library.
+* Interface Technologies: Expo-Linear-Gradient is used for visual continuity, and Expo-Font is utilized for customized typography (DM Sans and Playfair Display). Consistent experience across all devices is ensured via hardware-level "Safe Area" management.
+* Algorithm Layer: In future phases, the machine learning-based FSRS (Free Spaced Repetition Scheduler) algorithm, which analyses the user's memory state, will be fully implemented.
+### 4.3 Data Model
+Syntagma's data model is structured to track the learning process:
+* User Data: Secure JWT-based authentication data.
+* Content Structure: Flashcards consist of a front side (word, example sentence, phonetic info) and an expanded back side (translation, voice pronunciation, visual context).
+* Statistical Data: Metrics such as daily review counts, learned word volume, and accuracy rates are fetched via API and visualized on a dashboard.
+### 4.4 Synchronization and Offline Strategy
+A multi-layered strategy is followed for an uninterrupted user experience:
+* Offline Support: To maintain functionality in environments without internet access (e.g., airplanes, subways), data is stored in Local Storage.
+* Cloud Synchronization: Local data is automatically synchronized with the backend once an internet connection is established.
+* Cross-Platform Integration: Instant synchronization of cards created via a Chrome extension with the mobile app is planned for future implementation.
+
+### 4.5 Security
+Application security and data integrity are protected through the following methods:
+* Authentication: All login and registration processes are managed with a secure JWT (JSON Web Token) infrastructure.
+* Data Transmission: All data flow between the client and server is carried out over industry-standard encryption protocols.
+* Access Control: Operational layers and user-specific statistics are restricted within the framework of authorized sessions.
+### 4.6 Testing and Quality
+The application undergoes design and functional testing processes to maintain quality standards:
+* Visual Quality: The consistency of the academic design system, featuring #F2EDE4 (Beige) and #6B4226 (Brown) tones, is tested across different screen resolutions.
+* Performance: A low-latency experience is targeted through hardware-level Safe Area management and resource usage optimization.
+* User Feedback: The accuracy of the FSRS algorithm is analyzed through the "Remembered/Forgot" cycle, alongside the impact of the smart notification system (fewer than 3 per day) on the user.
