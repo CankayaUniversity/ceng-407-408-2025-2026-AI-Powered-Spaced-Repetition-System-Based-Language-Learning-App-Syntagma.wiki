@@ -158,3 +158,23 @@ The system is currently limited to a single language pair (English→Turkish). C
 Future development should prioritize multi-language pair support to serve a broader audience, comprehensive end-to-end testing across all subsystems.
 
 ## 6. References
+
+[1]  Open-Spaced-Repetition, “FSRS4Anki (Free Spaced Repetition Scheduler),” GitHub Repository, 2022. [Online]. Available: https://github.com/open-spaced-repetition/fsrs4anki. [Accessed 4 Nov 2025].
+
+[2]  Expertium, “SM-2 Algorithm (SuperMemo-2),” GitHub Pages, 2021. [Online]. Available: https://expertium.github.io/Algorithm.html. [Accessed 4 Nov 2025].
+
+[3]  Openrouter, “Openrouter.ai,” [Online]. Available: https://openrouter.ai/.
+
+[4]  Google, “Manifest V3,” Chrome Developers, [Online]. Available: https://developer.chrome.com/docs/extensions/mv3/. [Accessed 10 April 2026].
+
+[5]  I. Meta Platforms, “React Native: A framework for building native apps using React,” React Native, [Online]. Available: https://reactnative.dev/. [Accessed 10 April 2026].
+
+[6]  The PostgreSQL Global Development Group, “PostgreSQL Documentation,” PostgreSQL, [Online]. Available: https://www.postgresql.org/docs/. [Accessed 10 April 2026].
+
+[7]  Redis, “Redis,” Github, [Online]. Available: https://github.com/redis. [Accessed 15 May 2026].
+
+[8]  S. Contributors, “Spring Boot Reference Documentation,” Spring, [Online]. Available: https://docs.spring.io/spring-boot/index.html. [Accessed 10 April 2026].
+
+[9]  Expo, “Expo Documentation,” Expo, [Online]. Available: https://docs.expo.dev/. [Accessed 10 April 2026].
+
+[10]  Digital Ocean, “Digital Ocean,” Digital Ocean, [Online]. Available: https://www.digitalocean.com/. [Accessed 14 May 2026]. 
