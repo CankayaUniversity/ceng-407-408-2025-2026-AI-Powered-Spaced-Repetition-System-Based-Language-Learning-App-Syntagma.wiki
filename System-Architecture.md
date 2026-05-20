@@ -84,9 +84,11 @@ FR 3.1.5: The system should process each request only under the name of the corr
 
 FR 3.1.6: The system must store the user's basic profile information (user ID, email, preferences). 
  
-FR 3.2.2: The system should be able to save the user's learning preferences (notification settings, target daily word count, etc.). 
+**FR 3.2: User Information**
 
-FR 3.1.8: The system needs to update the user's last login time and active streak information. 
+FR 3.2.1: The system should be able to save the user's learning preferences (notification settings, target daily word count Daily new card limit, etc.).  
+
+FR 3.2.2: The system needs to update the user's last login time and active streak information. 
 
 **FR 3.3: Flashcard Management**
 
@@ -112,25 +114,27 @@ FR 3.4.2: The system must support creating, deleting, and updating collections.
 
 FR 3.4.3: The system must support adding or removing a flashcard from a collection. 
  
-
 **FR 3.5: AI Integration (Translation & Example Generation)**
 
-FR 3.5.1: The system should be able to generate AI-based translations for the selected word. 
+FR 3.5.1: The system should be able to generate AI-based translations for the selected sentence. 
 
 FR 3.5.2: The system should generate an example sentence containing the word. 
 
-FR 3.5.3: AI services should only be called from the backend (the frontend cannot access them directly). 
+FR 3.5.3: The system should generate sentence explanation for selected sentence. 
+
+FR 3.5.4: The system should generate word explanation for selected sentence’s context. 
+
+FR 3.5.5: AI services should only be called from the backend (the frontend cannot access them directly). 
 
 **FR 3.6: Spaced Repetition System (SRS)**
 
 FR 3.6.1: The system must store the FSRS (Free Spaced Repetition Scheduler) parameters (stability, difficulty, retrievability) in a dedicated SRS state for each flashcard.   
- 
-FR 3.6.2: The system should run the FSRS algorithm based on the user's review rating (GOOD, AGAIN). 
- 
+
+FR 3.6.2: The system should run the FSRS algorithm based on the user's review rating (e.g., GOOD, AGAIN). 
+
 FR 3.6.3: The system must calculate the next review date for the flashcard after each review. 
- 
+
 FR 3.6.4: The system should be able to generate a daily review list for the user. 
- 
 
 **FR 3.7: Review History Tracking**
   
@@ -150,11 +154,9 @@ FR 3.8.2: The system should show FR 3.8.1 statistics to authorized user.
  
 **FR 3.9: Sync & Offline Support**
  
-FR 3.9.1: The backend system must provide endpoints to push offline events and pull the latest server state to support the mobile application's offline-first architecture.
- 
-FR 3.9.2: Conflict resolution based on timestamps must be handled by the mobile client before pushing the final synchronized state to the backend. 
- 
-FR 3.9.3: Creating new flashcards in offline mode should not be allowed.  
+FR 3.9.1: The backend system must provide endpoints to push offline events and pull the latest server state to support the mobile application's offline-first architecture. 
+
+FR 3.9.2: Conflict resolution based on timestamps must be handled by the mobile client before pushing the final synchronized state to the backend.   
 
 **FR 3.10: Media Storage Management**
 
