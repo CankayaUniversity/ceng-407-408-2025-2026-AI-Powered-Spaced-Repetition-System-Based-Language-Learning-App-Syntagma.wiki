@@ -82,13 +82,11 @@ FR 3.1.4: The system must perform JWT validation on all protected API requests.
  
 FR 3.1.5: The system should process each request only under the name of the corresponding authenticated user. 
 
-**FR 3.2: User Profile & Preferences Management**
-
-FR 3.2.1: The system must store the user's basic profile information (user ID, email, preferences). 
+FR 3.1.6: The system must store the user's basic profile information (user ID, email, preferences). 
  
 FR 3.2.2: The system should be able to save the user's learning preferences (notification settings, target daily word count, etc.). 
 
-FR 3.2.3: The system needs to update the user's last login time and active streak information. 
+FR 3.1.8: The system needs to update the user's last login time and active streak information. 
 
 **FR 3.3: Flashcard Management**
 
@@ -125,9 +123,9 @@ FR 3.5.3: AI services should only be called from the backend (the frontend canno
 
 **FR 3.6: Spaced Repetition System (SRS)**
 
-FR 3.6.1: The system must store the SRS parameters (stability, difficulty, retrieval) for each flashcard. 
+FR 3.6.1: The system must store the FSRS (Free Spaced Repetition Scheduler) parameters (stability, difficulty, retrievability) in a dedicated SRS state for each flashcard.   
  
-FR 3.6.2: The system should run the FSRS algorithm based on the user's review result. (Remember the word? -yes or no) 
+FR 3.6.2: The system should run the FSRS algorithm based on the user's review rating (GOOD, AGAIN). 
  
 FR 3.6.3: The system must calculate the next review date for the flashcard after each review. 
  
@@ -152,11 +150,11 @@ FR 3.8.2: The system should show FR 3.8.1 statistics to authorized user.
  
 **FR 3.9: Sync & Offline Support**
  
-FR 3.9.1: The system should be able to synchronize reviews made by the mobile application in offline mode. 
+FR 3.9.1: The backend system must provide endpoints to push offline events and pull the latest server state to support the mobile application's offline-first architecture.
  
-FR 3.9.2: The system should resolve conflicts during synchronization based on timestamps. 
+FR 3.9.2: Conflict resolution based on timestamps must be handled by the mobile client before pushing the final synchronized state to the backend. 
  
-FR 3.9.3: Creating new flashcards in offline mode should not be allowed. 
+FR 3.9.3: Creating new flashcards in offline mode should not be allowed.  
 
 **FR 3.10: Media Storage Management**
 
@@ -177,6 +175,16 @@ FR 3.12.1: The system must log all critical backend operations.
 FR 3.12.2: Errors should be logged at appropriate log levels (INFO, WARN, ERROR). 
  
 FR 3.12.3: Logging should be done in a way that does not disclose user data. 
+
+**FR 3.13: Word Knowledge Management**
+
+FR 3.13.1: The system must track the knowledge status (e.g., KNOWN, LEARNING) of individual words (lemmas) for each user across the entire platform. 
+
+FR 3.13.2: The Spaced Repetition System should automatically update a word's status to KNOWN after a certain number of successful reviews (e.g., reaching a specific interval in FSRS). 
+
+FR 3.13.3: The system must allow users to manually mark specific words or a batch of words as already known. 
+
+FR 3.13.4: The system should support marking a set of words as known based on the user's current proficiency level (e.g., automatically marking A1 level words as KNOWN). 
 
 ### Mobile App
 
